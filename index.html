@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="GOOD SHOP؛ فروشگاه تخصصی تجهیزات گیمینگ">
+  <title>GOOD SHOP | دنیای تجهیزات گیمینگ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="topline"><span class="pulse"></span> ارسال سریع برای سفارش‌های بالای ۳ میلیون تومان <span class="topline-sep">✦</span> پشتیبانی تخصصی تجهیزات گیمینگ</div>
+
+  <header class="header">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="باز کردن منو"><span class="hamburger">☰</span></button>
+    <a class="brand" href="#"><span class="brand-mark">G<span>✦</span></span><span class="brand-name">GOOD<span>SHOP</span><small>LEVEL UP YOUR GAME</small></span></a>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">خانه</a>
+      <a href="#products">فروشگاه</a>
+      <a href="#categories">دسته‌بندی‌ها</a>
+      <a href="#deals">پیشنهاد ویژه</a>
+      <a href="#about">درباره ما</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-trigger" id="searchTrigger" aria-label="جستجو">⌕</button>
+      <button class="icon-btn cart-trigger" id="cartTrigger" aria-label="سبد خرید">♧<i id="cartCount">0</i></button>
+      <a class="profile-btn" href="#products">شروع خرید <span>↗</span></a>
+    </div>
+  </header>
+
+  <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="دنبال چی می‌گردی؟ مثلا کیبورد مکانیکال..."><button id="searchClose">✕</button></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div><div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> فروشگاه تخصصی گیمینگ <span class="eyebrow-dot">●</span> GOOD SHOP</div>
+        <h1>بازی رو<br><span class="gradient-text">یه لِول ببر بالاتر.</span></h1>
+        <p>تجهیزات حرفه‌ای، انتخاب هوشمندانه و تجربه‌ای متفاوت از خرید دنیای گیمینگ. ستاپ رؤیاییت رو همین‌جا بساز.</p>
+        <div class="hero-buttons"><a class="btn-primary" href="#products">مشاهده محصولات <span>↙</span></a><a class="btn-ghost" href="#categories"><span class="play-icon">▶</span> کشف دسته‌بندی‌ها</a></div>
+        <div class="hero-stats"><div><strong>۲۴۰<span>+</span></strong><small>محصول متنوع</small></div><i></i><div><strong>۹۸<span>%</span></strong><small>رضایت مشتریان</small></div><i></i><div><strong>۲۴<span>/۷</span></strong><small>پشتیبانی آنلاین</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+        <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1000&q=85" alt="ستاپ گیمینگ حرفه‌ای"></div>
+        <div class="float-card float-top"><span class="float-icon">✦</span><div><b>PRO GEAR</b><small>تجهیزات منتخب گیمرها</small></div></div>
+        <div class="float-card float-bottom"><span class="live-dot"></span><div><b>LEVEL UP!</b><small>وقت ارتقای ستاپته</small></div></div>
+        <div class="hero-cross">✳</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✈</span><p><b>ارسال سریع</b><small>به سراسر کشور</small></p></div>
+      <div><span>♧</span><p><b>ضمانت اصالت</b><small>خرید با خیال راحت</small></p></div>
+      <div><span>◈</span><p><b>پرداخت امن</b><small>درگاه پرداخت مطمئن</small></p></div>
+      <div><span>♧</span><p><b>پشتیبانی حرفه‌ای</b><small>کنار تو تا آخر بازی</small></p></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><span class="section-kicker">PICK YOUR GEAR</span><h2>دسته‌بندی <span class="gradient-text">تجهیزات</span></h2><p>هر چیزی که برای ساخت یک ستاپ خفن نیاز داری.</p></div><button class="text-link" id="allCategories">همه دسته‌ها <span>←</span></button></div>
+      <div class="category-grid">
+        <button class="category-card cat-purple" data-category="کیبورد"><span class="cat-number">01</span><span class="cat-emoji">⌨</span><b>کیبورد گیمینگ</b><small>صدای هر کلیک، یک قدم تا برد</small><span class="cat-arrow">↙</span></button>
+        <button class="category-card cat-blue" data-category="ماوس"><span class="cat-number">02</span><span class="cat-emoji">🖱</span><b>ماوس گیمینگ</b><small>دقتی فراتر از انتظار</small><span class="cat-arrow">↙</span></button>
+        <button class="category-card cat-pink" data-category="هدست"><span class="cat-number">03</span><span class="cat-emoji">🎧</span><b>هدست و صدا</b><small>توی بازی غرق شو</small><span class="cat-arrow">↙</span></button>
+        <button class="category-card cat-green" data-category="مانیتور"><span class="cat-number">04</span><span class="cat-emoji">🖥</span><b>مانیتور</b><small>هر فریم یک مزیت</small><span class="cat-arrow">↙</span></button>
+        <button class="category-card cat-orange" data-category="کنترلر"><span class="cat-number">05</span><span class="cat-emoji">🎮</span><b>کنترلر و کنسول</b><small>بازی به سبک خودت</small><span class="cat-arrow">↙</span></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading product-heading"><div><span class="section-kicker">GAMER'S CHOICE</span><h2>محصولات <span class="gradient-text">محبوب</span></h2><p>انتخاب‌هایی که ارزش ارتقای ستاپت رو دارن.</p></div>
+        <div class="product-controls"><div class="filter-pills" id="filterPills"><button class="filter-pill selected" data-filter="همه">همه</button><button class="filter-pill" data-filter="کیبورد">کیبورد</button><button class="filter-pill" data-filter="ماوس">ماوس</button><button class="filter-pill" data-filter="هدست">هدست</button><button class="filter-pill" data-filter="مانیتور">مانیتور</button></div><select id="sortSelect" aria-label="مرتب‌سازی"><option value="featured">مرتب‌سازی: پیشنهادی</option><option value="low">ارزان‌ترین</option><option value="high">گران‌ترین</option></select></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد 😕</div>
+      <div class="center-action"><button class="btn-outline" id="showAll">نمایش همه محصولات <span>←</span></button></div>
+    </section>
+
+    <section class="deal-banner" id="deals">
+      <div class="deal-bg"></div><div class="deal-copy"><span class="section-kicker">LIMITED DROP / 2026</span><h2>ستاپت رو ارتقا بده،<br><span>کمتر هزینه کن!</span></h2><p>پیشنهادهای ویژه GOOD SHOP برای گیمرهایی که همیشه یک قدم جلوترن.</p><a class="btn-primary" href="#products">دیدن پیشنهادها <span>↙</span></a></div>
+      <div class="deal-art"><div class="deal-disc">-۲۰٪<small>OFF</small></div><img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=900&q=85" alt="تجهیزات گیمینگ"></div>
+      <div class="deal-stamp">GOOD<br>DEAL<span>✦</span></div>
+    </section>
+
+    <section class="section why-section" id="about">
+      <div class="why-visual"><div class="why-image"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=900&q=85" alt="میز و تجهیزات گیمینگ"></div><div class="why-tag">BUILT FOR<br><b>GAMERS</b><span>✦</span></div></div>
+      <div class="why-copy"><span class="section-kicker">WHY GOOD SHOP?</span><h2>ما فقط فروشنده نیستیم؛<br><span class="gradient-text">هم‌تیمی توییم.</span></h2><p>انتخاب تجهیزات مناسب می‌تونه تجربه بازی رو متحول کنه. ما اینجاییم تا راحت‌تر انتخاب کنی، بهتر بازی کنی و از هر لحظه ستاپت لذت ببری.</p><div class="why-points"><div><span>01</span><p><b>انتخاب هوشمندانه</b><small>مشخصات شفاف برای تصمیم بهتر</small></p></div><div><span>02</span><p><b>تجربه خرید راحت</b><small>از پیدا کردن محصول تا ثبت سفارش</small></p></div><div><span>03</span><p><b>پشتیبانی کنار تو</b><small>برای انتخابی که بهش مطمئنی</small></p></div></div></div>
+    </section>
+
+    <section class="newsletter"><div class="newsletter-icon">✉</div><div><span class="section-kicker">JOIN THE SQUAD</span><h2>از تخفیف‌ها جا نمونی!</h2><p>ایمیلت رو ثبت کن تا از پیشنهادهای ویژه باخبر بشی.</p></div><form id="newsletterForm"><input type="email" placeholder="ایمیل تو..." required><button type="submit">عضویت <span>←</span></button></form></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="brand" href="#"><span class="brand-mark">G<span>✦</span></span><span class="brand-name">GOOD<span>SHOP</span><small>LEVEL UP YOUR GAME</small></span></a><p>تجهیزات درست، تجربه بازی بهتر.<br>برای ساختن ستاپی که لایقشی.</p><div class="socials"><a href="#" aria-label="اینستاگرام">◎</a><a href="#" aria-label="تلگرام">➤</a><a href="#" aria-label="یوتیوب">▶</a></div></div><div class="footer-links"><div><b>دسترسی سریع</b><a href="#home">صفحه اصلی</a><a href="#products">فروشگاه</a><a href="#categories">دسته‌بندی‌ها</a></div><div><b>راهنمای خرید</b><a href="#about">درباره ما</a><a href="#about">قوانین و مقررات</a><a href="#about">تماس با ما</a></div><div><b>ارتباط با ما</b><a href="mailto:hello@goodshop.example">hello@goodshop.example</a><a href="#">هر روز، ۹ تا ۲۱</a></div></div><div class="footer-bottom"><span>© 2026 GOOD SHOP — تمام حقوق محفوظ است.</span><span>MADE FOR GAMERS <b>✦</b></span></div></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer cart-drawer" id="cartDrawer" aria-label="سبد خرید"><div class="drawer-head"><div><span class="section-kicker">YOUR SELECTION</span><h3>سبد خرید <span id="drawerCount">(۰)</span></h3></div><button class="close-btn" data-close="cartDrawer">✕</button></div><div class="cart-items" id="cartItems"><div class="cart-empty"><span>♧</span><b>سبدت هنوز خالیه!</b><small>یه محصول خفن انتخاب کن و برگرد.</small></div></div><div class="cart-footer"><div class="cart-total"><span>جمع کل</span><b id="cartTotal">۰ تومان</b></div><button class="checkout-btn" id="checkoutBtn">ادامه فرایند خرید <span>←</span></button><small>پرداخت در این نسخه نمایشی فعال نیست.</small></div></aside>
+  <aside class="drawer category-drawer" id="categoryDrawer"><div class="drawer-head"><div><span class="section-kicker">EXPLORE GEAR</span><h3>دسته‌بندی‌ها</h3></div><button class="close-btn" data-close="categoryDrawer">✕</button></div><div class="drawer-categories"><button data-category="همه">✦ همه محصولات <span>←</span></button><button data-category="کیبورد">⌨ کیبورد گیمینگ <span>←</span></button><button data-category="ماوس">🖱 ماوس گیمینگ <span>←</span></button><button data-category="هدست">🎧 هدست و صدا <span>←</span></button><button data-category="مانیتور">🖥 مانیتور <span>←</span></button><button data-category="کنترلر">🎮 کنترلر و کنسول <span>←</span></button></div><div class="drawer-note">GOOD SHOP <span>✦</span> LEVEL UP YOUR GAME</div></aside>
+  <div class="toast" id="toast"><span>✓</span><b id="toastText">به سبد خرید اضافه شد</b></div>
+  <script src="app.js"></script>
+</body>
+</html>
